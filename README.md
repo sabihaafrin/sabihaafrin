@@ -1,6 +1,6 @@
 ## Hi, I'm Sabiha
 
-I'm a machine learning and data scientist with an MSc in Artificial Intelligence and Data Science (Distinction) from the University of Hull. I like working through a whole data problem, from exploring and cleaning the data to building, evaluating and explaining models, across NLP, large language models, computer vision and structured data.
+I'm a machine learning and data scientist with an MSc in Artificial Intelligence and Data Science from the University of Hull. I like working through a whole data problem, from exploring and cleaning the data to building, evaluating and explaining models, across NLP, large language models, computer vision and structured data.
 
 Right now I'm building applied AI projects and looking for graduate and junior roles in data science, machine learning and applied AI.
 
